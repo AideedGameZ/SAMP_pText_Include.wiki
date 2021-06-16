@@ -1,4 +1,4 @@
-# SetText_2( text1[], text2[] )
+Syntax: SetText_2( text1[], text2[] )
 
 1. text1[] : first text
 1. text2[] : second text
