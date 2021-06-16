@@ -1,3 +1,7 @@
+# pText Wikipedia
+
+
+
 # SetText( text[] );
 
 text[] : text to write anything
