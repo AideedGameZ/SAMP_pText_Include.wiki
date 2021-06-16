@@ -1,4 +1,4 @@
-# SetText( text[] );
+Syntax: SetText( text[] );
 
 text[] : text to write anything
 
