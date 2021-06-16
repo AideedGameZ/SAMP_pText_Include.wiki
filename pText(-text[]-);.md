@@ -1,6 +1,6 @@
 Syntax: pText( text[] );
 
-text[] : text to write anything
+text[] : String
 
 For example:
 
