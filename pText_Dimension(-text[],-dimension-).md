@@ -1,4 +1,4 @@
-Syntax: pText_Text( text[], dimension )
+Syntax: pText_Dimension( text[], dimension )
 
 1. text1[] : first String
 1. dimension : An integer to put in between [ and ]
