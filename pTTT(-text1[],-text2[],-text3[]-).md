@@ -5,7 +5,7 @@ text2: The second string
 text3: The third string
 
 ```
-print( pTT("Welcome ", "To ", "Server") );
+print( pTTT("Welcome ", "To ", "Server") );
 ```
 
 Output: Welcome To Server
