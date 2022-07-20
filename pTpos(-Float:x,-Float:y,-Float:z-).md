@@ -14,5 +14,7 @@ print( pTpos(x,y,z) );
 ```
 
 Output:
-James is at \n
+```
+James is at
 5.35239025, 32.3592052, 2.3583902
+```
