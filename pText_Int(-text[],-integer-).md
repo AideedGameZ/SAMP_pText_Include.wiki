@@ -1,4 +1,4 @@
-Syntax: pText_Int( text[], integer )
+Syntax: pText_Int( text[], integer ) / pTI( text[], integer )
 
 text[] : String
 integer : Integer variable
