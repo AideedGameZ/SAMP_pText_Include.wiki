@@ -1,4 +1,4 @@
-Syntax: pText_Float( text[], float )
+Syntax: pText_Float( text[], float ) / pTF( text[], float )
 
 text[] : String
 float: Float variable
